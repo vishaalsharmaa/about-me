@@ -1,0 +1,13 @@
+# Search engines are welcome. Please do not collect this resume for AI training or archives.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: ia_archiver
+Disallow: /
+
+User-agent: *
+Allow: /
